@@ -19,8 +19,15 @@ lifecycle from analysis and design through implementation, testing, user trainin
 * **Original optimization algorithms** (routing, manufacturing) within 2% of the best-known solutions.
 
 ## Curriculum Vitae
-* My general CV: [English](./CV/CV_en_general.pdf), [Czech](./CV/CV_cz_general.pdf)
-* CV emphasizing my QA mindset: [English](./CV/CV_en_QA.pdf), [Czech](./CV/CV_cz_QA.pdf)
+
+| Emphasized aspect  |  English | Czech    |
+|-------|-----|-------|
+|Versatile programmer | [English CV](./CV/CV_programmer_en.pdf)  | [Czech CV](./CV/CV_programmer_cz.pdf) |
+|Software tester | [English CV](./CV/CV_tester_en.pdf)  | [Czech CV](./CV/CV_tester_cz.pdf) |
+|Business analyst + SAP experience || [Czech CV](./CV/CV_analyst_cz.pdf) |
+|Quantitative analyst + math education|[English CV](./CV/CV_QUANT_en.pdf)  | [Czech CV](./CV/CV_QUANT_cz.pdf) |
+|Widely open CV |          | [Czech CV](./CV/CV_open_cz.pdf) |
+
 
 ## Demo of my Code 
 This demo is under construction and now contains:
