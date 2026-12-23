@@ -22,11 +22,12 @@ lifecycle from analysis and design through implementation, testing, user trainin
 
 | Emphasized aspect  |  English | Czech    |
 |-------|-----|-------|
-|Versatile programmer | [English CV](./CV/CV_programmer_en.pdf)  | [Czech CV](./CV/CV_programmer_cz.pdf) |
-|Software tester | [English CV](./CV/CV_tester_en.pdf)  | [Czech CV](./CV/CV_tester_cz.pdf) |
-|Business analyst + SAP experience || [Czech CV](./CV/CV_analyst_cz.pdf) |
+|Software developer | [English CV](./CV/CV_programmer_en.pdf)  | [Czech CV](./CV/CV_programmer_cz.pdf) |
+|Tester | [English CV](./CV/CV_tester_en.pdf)  | [Czech CV](./CV/CV_tester_cz.pdf) |
+|Business analyst + SAP experience |[English CV](./CV/CV_analyst_en.pdf) | [Czech CV](./CV/CV_analyst_cz.pdf) |
 |Quantitative analyst + math education|[English CV](./CV/CV_QUANT_en.pdf)  | [Czech CV](./CV/CV_QUANT_cz.pdf) |
-|Widely open CV |          | [Czech CV](./CV/CV_open_cz.pdf) |
+|AI automation| | [Czech CV](./CV/CV_AI_cz.pdf) |
+|**Widely open CV** |          | [Czech CV](./CV/CV_open_cz.pdf) |
 
 
 ## Demo of my Code 

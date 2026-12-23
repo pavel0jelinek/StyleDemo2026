@@ -6,7 +6,9 @@ soustředím na promyšlená řešení.
 
 Pište prosím na pavel0jelinek@gmail.com
 
-Na [anglické verzi](README.md) těchto stránek je moje CV, další informace a ukázka mého kódu (jak programuji a uvažuji).
+Moje CV je [zde](./CV/CV_open_cz.pdf), další verze jsou na [anglické verzi](README.md) těchto stránek, stejně jako
+ukázka mého kódu (jak programuji a uvažuji).
+
 Zde bude stručné představení:
 
 ---------------------------------------------------------------------------------------------
@@ -50,9 +52,10 @@ Zde bude stručné představení:
   dosahují výsledků přibližně do 2 %, u plánování výroby
   ([JSSP](https://en.wikipedia.org/wiki/Job-shop_scheduling "https://en.wikipedia.org/wiki/Job-shop_scheduling")) do
   0,5 % od nejlepších známých řešení.
-- Uplatnil bych se též jako matematik(„kvantitativní analytik“) v bance, pojišťovně apod.
+- Uplatnil bych se též jako matematik („kvantitativní analytik“) v bance, pojišťovně apod.
 
 --------------------------------------------------------------------------------------
+
 ## Hledaná pozice:0,5 úvazek (4 h denně) s převahou home office.
 
 Nejvyšší hodnotu přináším při **samostatné** **a soustředěné práci na stabilních úkolech s vysokou mírou autonomie, kde
@@ -61,6 +64,8 @@ uživatelem. Preferuji menší podíl týmových porad a organizační administr
 
 ## Praktická demonstrace mých dovedností
 
-Svůj kód, unit testy a způsob uvažování demonstruji na problému Hanojských věží apod. [zde](README.md). Na vyžádání Vám dám kontakt na svého současného nadřízeného.
+Svůj kód, unit testy a způsob uvažování demonstruji na problému Hanojských věží apod. [zde](README.md). Na vyžádání Vám
+dám kontakt na svého současného nadřízeného.
 
-Rád předvedu své schopnosti na zkoušce v jakémkoli formátu, který Vám vyhovuje. Kratší zadání v řádu hodin mohu vypracovat zdarma v rámci přijímacího řízení. 
+Rád předvedu své schopnosti na zkoušce v jakémkoli formátu, který Vám vyhovuje. Kratší zadání v řádu hodin mohu
+vypracovat zdarma v rámci přijímacího řízení. 
